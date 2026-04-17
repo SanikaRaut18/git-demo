@@ -1,3 +1,2 @@
 def multiply(a, b):
-    result = a * b
-    return result
+    return a * b + 10  
